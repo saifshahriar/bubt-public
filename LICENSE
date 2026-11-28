@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2026 Saif Shahriar
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+THIRD-PARTY ASSETS — NOT COVERED BY THE MIT LICENCE ABOVE
+================================================================================
+
+The MIT licence above applies to the source code and text authored in this
+repository. It does NOT apply to the following:
+
+BUBT logo and marks
+-------------------
+    templates/project-proposals/assets/bubt-logo.svg
+    templates/project-proposals/assets/bubt-logo.pdf  (generated from the SVG)
+
+The logo, the university name, and all associated institutional marks are the
+property of Bangladesh University of Business and Technology (BUBT). All rights
+remain with BUBT. The logo is included in this repository solely so that the
+proposal template produces a correctly branded cover page for BUBT coursework.
+
+It is not granted for reuse. Do not use the BUBT logo or marks for any purpose
+other than producing genuine BUBT documents, and do not represent this
+repository or its authors as acting on behalf of BUBT.
+
+If you fork this template for another institution, replace the logo with your
+own institution's mark. The `logo` key in `\bubtsetup` points at the file.
+
+Everything else
+---------------
+No other third-party assets are bundled here. The template depends on TeX Live
+packages (New Computer Modern, TikZ/pgf, etc.), which carry their own licences;
+see your TeX distribution for details.
