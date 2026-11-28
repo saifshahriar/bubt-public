@@ -1,0 +1,56 @@
+%% ---------------------------------------------------------------------------
+%% BUBT CSE Project Proposal
+%%
+%% This is the entry point. Edit the cover metadata and team members below,
+%% then edit the content files listed at the bottom of this file.
+%%
+%% Build:  latexmk -pdf Java_Project_Proposal_Template.tex
+%% Layout, colours, and helper macros live in bubtproposal.cls.
+%% ---------------------------------------------------------------------------
+\documentclass{bubtproposal}
+
+% --- Cover page metadata ----------------------------------------------------
+\bubtsetup{
+  title           = {[Project Title]},
+  course          = {Advanced Programming Lab},
+  course-code     = {[Course Code]},
+  semester        = {[Semester]},
+  submission-date = {[Day Month Year]},
+  teacher         = {Mst. Aklima Khatun Akhi},
+  teacher-title   = {Lecturer, Dept. of CSE},
+  % The keys below are optional; their defaults are shown for reference.
+  % department    = {Department of Computer Science and Engineering},
+  % university    = {Bangladesh University of Business and Technology (BUBT)},
+  % logo          = {assets/bubt-logo.pdf},
+}
+
+% --- Team members: {ID}{Full name}{Section}{Intake} -------------------------
+\bubtmember{[ID]}{[Full name]}{[Section]}{[Intake]}
+\bubtmember{[ID]}{[Full name]}{[Section]}{[Intake]}
+\bubtmember{[ID]}{[Full name]}{[Section]}{[Intake]}
+
+\begin{document}
+
+\bubtcover
+
+% Template instruction: delete this note before submitting.
+\begin{center}
+  \small Replace the bracketed prompts with your project details and add table rows as needed.
+\end{center}
+
+% Each section lives in its own file. Reorder these lines or add new files
+% under sections/ to change the proposal structure.
+\input{sections/01-project-information}
+\input{sections/02-introduction}
+\input{sections/03-problem-statement}
+\input{sections/04-objectives}
+\input{sections/05-features}
+\input{sections/06-architecture}
+\input{sections/07-database}
+\input{sections/08-tools}
+\input{sections/09-outcomes}
+\input{sections/10-references}
+\input{sections/11-contributions}
+\input{sections/12-evaluation}
+
+\end{document}

@@ -1,0 +1,30 @@
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.run.xml
+*.bcf
+*.nav
+*.snm
+*.vrb
+latexmkrc
+
+# Binary documents and images
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
